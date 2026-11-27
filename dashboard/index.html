@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Radar — pre-token protocols ranked by implied launch value</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17" fill="none" stroke="#2dd4bf" stroke-width="2"/><circle cx="20" cy="20" r="10.5" fill="none" stroke="#2dd4bf" stroke-width="1" opacity=".55"/><circle cx="20" cy="20" r="4" fill="none" stroke="#2dd4bf" stroke-width="1" opacity=".35"/><line x1="20" y1="20" x2="31" y2="9" stroke="#f5b942" stroke-width="2"/><circle cx="27.5" cy="12.5" r="2.4" fill="#f5b942"/></svg>
+    <div>
+      <h1>Token Radar</h1>
+      <p class="tagline">Protocols with no token yet, ranked by what their launch would be worth — and how to farm each one.</p>
+    </div>
+  </div>
+  <nav class="tabs" aria-label="Views">
+    <a href="#/" data-nav="board">The board</a>
+    <a href="#/model" data-nav="model">How ranking works</a>
+  </nav>
+</header>
+<p class="asof" id="asof"></p>
+<section class="stats" id="stats" aria-label="Headline figures"></section>
+<main id="view" tabindex="-1"></main>
+<footer class="foot">
+  <p>Implied value is this radar's own model claim, argued from the snapshot's figures — not a prediction that a token will be issued, or when. A protocol here <em>records</em> no token in DefiLlama's record; that is all the snapshot can say. Farm plans are starting points, not financial advice: size every position as if it could go to zero.</p>
+</footer>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
